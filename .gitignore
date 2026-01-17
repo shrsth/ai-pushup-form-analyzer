@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Session data (generated)
+backend/sessions/
+
+# Model artifacts (optional: keep or remove)
+# backend/*.pkl
